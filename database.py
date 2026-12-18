@@ -7,7 +7,7 @@ DB_PATH = Path(__file__).parent / "psy_req.db"
 CREATE_TABLE_SQL = """
 CREATE TABLE IF NOT EXISTS help_requests (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id INTEGER NOT NULL UNIQUE,
+    user_id INTEGER NOT NULL,
     age INTEGER NOT NULL,
     fullname TEXT NOT NULL,
     q1 TEXT,
